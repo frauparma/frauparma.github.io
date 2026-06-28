@@ -52,8 +52,8 @@
     a:hover { color: var(--fp-red-dark); }
 
     .navbar {
-      background: rgba(255, 250, 243, .92);
-      backdrop-filter: blur(14px);
+      /*background: rgba(255, 250, 243, .92);*/
+      backdrop-filter: blur(30px);
       border-bottom: 1px solid var(--fp-line);
     }
 
