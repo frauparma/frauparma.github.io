@@ -40,6 +40,10 @@
       display: none;
     }
 
+    .serious-mode .creative-only {
+        display: none !important;
+    }
+
     h1, h2, h3, .brand, .menu-title {
       font-family: "Fraunces", Georgia, serif;
     }
